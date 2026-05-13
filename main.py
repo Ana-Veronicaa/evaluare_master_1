@@ -3,8 +3,8 @@ def salut():
     return "Salut din evaluare_master_1!"
 
 def aduna(a, b):
-    """Aduna doua numere."""
-    return a + b
+    """Aduna doua numere si adauga 1 bonus."""
+    return a + b + 1
 
 def inmulteste(a, b):
     """Inmulteste doua numere."""

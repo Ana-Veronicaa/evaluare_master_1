@@ -1,0 +1,14 @@
+============================================
+EVALUARE MASTER 1
+============================================
+
+Acest proiect contine o aplicatie Python simpla
+creata pentru evaluarea cursului de Master.
+
+Fisiere:
+- main.py: aplicatia principala
+- requirements.txt: dependente Python
+- intro.txt: acest fisier
+
+Autor: Ana-Veronicaa
+Data: 2026
